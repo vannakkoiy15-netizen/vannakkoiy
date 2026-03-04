@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vannak Koiy | Civil Engineering Portfolio</title>
+    <style>
+        /* Base Styles */
+        :root {
+            --primary-color: #003366; /* Dark Blue from LaTeX */
+            --secondary-color: #f4f7f6;
+            --text-color: #333;
+            --light-text: #666;
+            --border-color: #ddd;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #fff;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #00509e;
+            text-decoration: underline;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        h1 { font-size: 2.5rem; }
+        h2 { 
+            font-size: 1.75rem; 
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 0.25rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+        h3 { font-size: 1.25rem; color: #222; }
+        
+        .date-location {
+            color: var(--light-text);
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        p { margin-bottom: 1rem; }
+        
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li { margin-bottom: 0.25rem; }
+
+        /* Layout */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background-color: var(--secondary-color);
+            padding: 4rem 0;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-info a {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-weight: 500;
+        }
+
+        /* Main Content */
+        main {
+            padding: 2rem 0 4rem;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 2rem;
+        }
+
+        /* Badges for Skills */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 1rem;
+        }
+
+        .skill-badge {
+            background-color: var(--primary-color);
+            color: #fff;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: #fff;
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .date-location {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Vannak Koiy</h1>
+            <p style="font-size: 1.2rem; color: var(--light-text); margin-top: 0.5rem;">Civil Engineering & Construction Science</p>
+            <div class="contact-info">
+                <a href="tel:4055468732">📞 405-546-8732</a>
+                <a href="mailto:vannakkoiy15@gmail.com">✉️ vannakkoiy15@gmail.com</a>
+                <a href="https://www.linkedin.com/in/vannak-koiy/" target="_blank">🔗 linkedin.com/in/vannak-koiy/</a>
+                <span>📍 Norman, Oklahoma</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a Civil Engineering undergraduate at the University of Oklahoma with a minor in Construction Science. My academic and professional pursuits are deeply rooted in developing resilient infrastructure and sustainable building design. Currently, I am actively preparing for the LEED v4 AP exam to deepen my expertise in green building practices and Passive House principles. Recently honored as the March 2026 International Student-of-the-Month by the Norman Lions Club, I am passionate about utilizing engineering to create positive environmental and social impacts.</p>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            
+            <div class="education-item">
+                <h3>University of Oklahoma</h3>
+                <div class="date-location">
+                    <span>Bachelor of Science in Civil Engineering | Minor: Construction Science</span>
+                    <span>Expected May 2028 | Norman, OK</span>
+                </div>
+                <p><strong>Major OU GPA:</strong> 4.00/4.00</p>
+                <ul>
+                    <li><strong>Honors:</strong> Davis United World College Scholar, GCoE Engineering Research Fellowship, John H. Marsh Civil Engineering Scholar, Norman Lion's Club Scholarship</li>
+                </ul>
+            </div>
+
+            <div class="education-item">
+                <h3>University of California, Berkeley Extension</h3>
+                <div class="date-location">
+                    <span>Certificate in Construction Management and Leadership</span>
+                    <span>Expected May 2027 | Berkeley, CA</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="research">
+            <h2>Research Experience</h2>
+            
+            <div class="experience-item">
+                <h3>Geotechnical Engineering Undergraduate Research Assistant</h3>
+                <div class="date-location">
+                    <span>Donald G. Fears Structural Engineering Lab, University of Oklahoma</span>
+                    <span>Apr 2025 &ndash; Present | Norman, OK</span>
+                </div>
+                <ul>
+                    <li>Working on Oklahoma DOT-funded project to develop updated geotextile specifications for subgrade stabilization.</li>
+                    <li>Conducting large-scale plate load tests (ASTM) on aggregate base-subgrade models to evaluate modern geotextile products.</li>
+                    <li>Analyzing geotechnical data on soil strength and deformation to determine efficacy of various stabilization products.</li>
+                    <li>Supporting development of updated ODOT material specifications for implementation in field projects.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3>Ecological Undergraduate Research Assistant</h3>
+                <div class="date-location">
+                    <span>Interdisciplinary Studies, University of Oklahoma</span>
+                    <span>Jan 2026 &ndash; Present | Norman, OK</span>
+                </div>
+                <ul>
+                    <li>Co-author and drive NSF-funded interdisciplinary research alongside Dr. Farina King, Madelyn, and Marcela, examining the impacts of environmental challenges, such as flooding and air quality, on the Otoe-Missouria Tribe and other Native communities.</li>
+                    <li>Manage the scheduling, transcription, and thematic organization of oral history interviews to preserve vital community experiences.</li>
+                    <li>Perform comprehensive archival research across tribal and historical databases to synthesize environmental data for ongoing studies.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h2>Professional Experience</h2>
+            
+            <div class="experience-item">
+                <h3>Engineering Intern</h3>
+                <div class="date-location">
+                    <span>Standard Engineering & Field Services</span>
+                    <span>May 2025 &ndash; Aug 2025 | Oklahoma City, OK</span>
+                </div>
+                <ul>
+                    <li><strong>Geotechnical & Lab Testing:</strong> Executed subsurface investigations and lab soil characterizations (ASTM D4318, UCS, sieve analysis) for ODOT infrastructure projects using HSA and solid stem rigs to author accurate boring logs.</li>
+                    <li><strong>Building Envelope Diagnostics:</strong> Developed ASTM E331 water penetration testing protocols and designed drainage and waterproofing facility correction proposals for the Oklahoma School for the Deaf.</li>
+                    <li><strong>Materials QA/QC:</strong> Conducted field and laboratory testing for fresh concrete (ASTM C39, C231), soil compaction (ASTM D6938), and asphalt stability (ASTM D6926).</li>
+                    <li><strong>Special Inspections:</strong> Performed structural inspections for high-strength bolting (A325/A490), firestop systems, and in-place concrete tensile strength (ASTM C1583).</li>
+                    <li><strong>Technical Documentation:</strong> Utilized CAD and Geosystem software to manage field data and draft technical diagrams for engineering reports.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3>Social Impact & Engineering Intern</h3>
+                <div class="date-location">
+                    <span>World Housing Organization</span>
+                    <span>Sep 2025 &ndash; Nov 2025 | Vancouver, BC</span>
+                </div>
+                <ul>
+                    <li>Contributed engineering expertise to support development of 40-home community village in Cambodia.</li>
+                    <li>Collaborated with architects to analyze architectural plans, budgets, and construction methodologies.</li>
+                    <li>Produced comprehensive engineering report for donor compliance and funding efforts.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="leadership">
+            <h2>Leadership & Involvement</h2>
+            
+            <div class="experience-item">
+                <h3>Secretary</h3>
+                <div class="date-location">
+                    <span>ASEAN Student Association, University of Oklahoma</span>
+                    <span>Aug 2025 &ndash; Present | Norman, OK</span>
+                </div>
+                <ul>
+                    <li>Manage meeting minutes, member communications, and event coordination for Southeast Asian student community.</li>
+                    <li>Organize cultural exchange events promoting ASEAN heritage on campus.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3>Fundraising Officer</h3>
+                <div class="date-location">
+                    <span>UWC Cambodia National Committee</span>
+                    <span>Dec 2024 &ndash; Present | Remote</span>
+                </div>
+                <ul>
+                    <li>Develop and implement fundraising strategies to support Cambodian students pursuing international education.</li>
+                    <li>Conduct donor outreach and cultivate relationships with alumni and supporters.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3>Engineering Representative</h3>
+                <div class="date-location">
+                    <span>University Libraries Student Advisory Council</span>
+                    <span>Sep 2025 &ndash; Present | Norman, OK</span>
+                </div>
+                <ul>
+                    <li>Selected to represent engineering students on university-wide council advising library administration.</li>
+                    <li>Provide direct feedback to Dean of Libraries to shape strategic initiatives for over 30,000 users.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3>Interim President</h3>
+                <div class="date-location">
+                    <span>Engineering Without Borders - University of Oklahoma Chapter</span>
+                    <span>Nov 2024 &ndash; May 2025 | Norman, OK</span>
+                </div>
+                <ul>
+                    <li>Led and managed all chapter operations including creating agendas and conducting meetings.</li>
+                    <li>Facilitated communication between project leaders and executive team.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="additional-experience">
+            <h2>Additional Experience</h2>
+            
+            <div class="experience-item">
+                <h3>Learning Spaces Technician - Student Employee</h3>
+                <div class="date-location">
+                    <span>University of Oklahoma IT - Engineering Lab</span>
+                    <span>Nov 2024 &ndash; Jan 2026 | Norman, OK</span>
+                </div>
+                <ul>
+                    <li>Provide on-call technical support and troubleshooting for hardware and software in classrooms and labs.</li>
+                    <li>Perform proactive maintenance to ensure all technology and learning spaces are fully operational.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3>STEAM Lab Technician Intern</h3>
+                <div class="date-location">
+                    <span>Neeson Cripps Academy</span>
+                    <span>May 2023 &ndash; Aug 2023 | Phnom Penh, Cambodia</span>
+                </div>
+                <ul>
+                    <li>Operated and maintained engineering lab equipment including 3D printers, laser cutters, and CNC machines.</li>
+                    <li>Facilitated hands-on STEAM projects by guiding students in design iteration and prototyping.</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <h3>Junior Project Architect Intern</h3>
+                <div class="date-location">
+                    <span>Cambodian Children's Fund</span>
+                    <span>May 2022 &ndash; Dec 2022 | Phnom Penh, Cambodia</span>
+                </div>
+                <ul>
+                    <li>Implemented design of community project in impoverished area of Phnom Penh.</li>
+                    <li>Coordinated opening of community garden benefiting over 500 individuals.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills & Certifications</h2>
+            
+            <h3>Technical Software</h3>
+            <div class="skills-container">
+                <span class="skill-badge">AutoCAD</span>
+                <span class="skill-badge">Civil 3D</span>
+                <span class="skill-badge">SketchUp</span>
+                <span class="skill-badge">Revit (Basic)</span>
+                <span class="skill-badge">Microsoft Office</span>
+                <span class="skill-badge">Geosystem Software</span>
+                <span class="skill-badge">BIM (Basic)</span>
+            </div>
+
+            <h3 style="margin-top: 1rem;">Laboratory Testing & Standards</h3>
+            <div class="skills-container">
+                <span class="skill-badge">ASTM C39</span>
+                <span class="skill-badge">ASTM C143</span>
+                <span class="skill-badge">ASTM C172</span>
+                <span class="skill-badge">ASTM C231</span>
+                <span class="skill-badge">ASTM D698</span>
+                <span class="skill-badge">ASTM D1557</span>
+                <span class="skill-badge">ASTM D4318</span>
+                <span class="skill-badge">ASTM D6938</span>
+                <span class="skill-badge">Plate Load Testing</span>
+                <span class="skill-badge">Soil Classification</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Vannak Koiy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
